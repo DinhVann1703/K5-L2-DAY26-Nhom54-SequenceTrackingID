@@ -17,6 +17,8 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 |   3 | Nguyễn Hán Trường Giang | 2A202603112 | - | 9–15 | Giữ sổ ID |
 |   4 | Nguyễn Văn Hoà | 2A202603139 | - | 15–24 | QC |
 
+Ghi chú Phase 2: Văn (STT 1) gộp Track và gán `gid` cho cả chuỗi 25 frame trên một task; các tệp `nop_bai/p2/1.json`…`4.json` (và `goc/`) là cùng một bản của Văn, `tools/ghep.py` tự lấy đúng khúc theo STT.
+
 ## Cá nhân
 
 Mỗi thành viên có một báo cáo riêng trong `report/team/` dạng `MSSV_HoTen.md`.
